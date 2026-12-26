@@ -1,0 +1,9 @@
+Bridge/BoxController.lean, Bridge/BoxSimulation.lean and Bridge/GuardedMacros.lean
+
+Copyright (c) 2026 Robert D. Barish. Released under Apache-2.0.
+SPDX-License-Identifier: Apache-2.0
+
+Modified for the single-cut project. These arguments adapt the proofs
+in Complexity/StackCompiler.lean, StackPop.lean and StackSimulation.lean
+at commit 677dfa5392cb638bca0f3b88beebcb65cc6cf3a5.
+The license is reproduced in Barish.txt.

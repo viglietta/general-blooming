@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the formal proof and include its release URL."
+title: "Blooming of polyhedra with triangular faces is PSPACE-complete"
+type: software
+authors:
+  - family-names: "Viglietta"
+    given-names: "Giovanni"
+repository-code: "https://github.com/viglietta/general-blooming"
+url: "https://github.com/viglietta/general-blooming/releases/tag/proof"
+abstract: >-
+  We give two nets admitting no blooming, one for a polyhedron of genus
+  zero with 13 convex faces and one for such a polyhedron with 16 triangles.
+  Given a polyhedron of genus zero and a prescribed net, deciding whether
+  the net admits a blooming is PSPACE-complete.
+  The problem remains PSPACE-complete for triangular faces, and also for
+  convex faces of at most 12 sides with at most 4 faces at each vertex.
+  Both constructions have integer vertex coordinates in both drawings.
+keywords:
+  - polyhedra
+  - edge unfolding
+  - blooming
+  - motion planning
+  - PSPACE-completeness
+  - Lean 4
